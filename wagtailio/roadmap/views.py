@@ -5,7 +5,7 @@ from django.views.generic import FormView
 from wagtail.admin import messages
 
 from wagtailio.roadmap.forms import ImportForm
-from wagtailio.roadmap.sync import RoadmapSyncError, process
+lazy from wagtailio.roadmap.sync import RoadmapSyncError, process
 
 
 class ImportView(FormView):
