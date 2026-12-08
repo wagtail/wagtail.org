@@ -31,7 +31,7 @@
                                         <span>
                                             {{ item.title }}
                                         </span>
-                                        {% include "patterns/components/icon/icon.html" with icon="arrow-up-right-from-square" variant="simple" %}
+                                        {% include "patterns/components/icon/icon.html" with icon="arrow-up-right-from-square" variant="simple" classes="icon" fill="currentColor" only %}
                                     </h3>
                                 </a>
                                 <div class="milestone-item__labels">
@@ -58,10 +58,10 @@
                                     >
                                         {% if item.needs_sponsorship %}
                                             Sponsor this
-                                            {% include "patterns/components/icon/icon.html" with icon="arrow" variant="simple" %}
+                                            {% include "patterns/components/icon/icon.html" with icon="arrow" variant="simple" classes="icon" fill="currentColor" only %}
                                         {% elif item.sponsored %}
                                             Sponsored
-                                            {% include "patterns/components/icon/icon.html" with icon="heart" variant="simple" %}
+                                            {% include "patterns/components/icon/icon.html" with icon="heart" variant="simple" classes="icon" fill="currentColor" only %}
                                         {% endif %}
                                     </a>
                                 {% endif %}
@@ -75,7 +75,7 @@
                                         {% endif %}
                                     >
                                         Contribute
-                                        {% include "patterns/components/icon/icon.html" with icon="arrow" variant="simple" %}
+                                        {% include "patterns/components/icon/icon.html" with icon="arrow" variant="simple" classes="icon" fill="currentColor" only %}
                                     </a>
                                 {% endif %}
                             {% endif %}

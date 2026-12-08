@@ -4,6 +4,6 @@
             <h2 class="cta__title teaser-heading">{{ value.cta.text }}</h2>
             <p class="cta__description teaser-intro">{{ value.description }}</p>
         </div>
-        <svg class="arrow arrow--large" aria-hidden="true"><use xlink:href="#arrow"></use></svg>
+        {% include "patterns/components/icon/icon.html" with icon="arrow" variant="simple" classes="arrow arrow--large" only %}
     </a>
 </div>

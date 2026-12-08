@@ -15,12 +15,8 @@
                 <h2 class="hero__subheading intro-big">A (mostly) weekly email with updates from the Wagtail core team.</h2>
             </div>
             <div class="hero__icon hero__icon--paper-plane">
-                <svg class="hero__light-mode" aria-hidden="true">
-                    <use xlink:href="#paper-plane"></use>
-                </svg>
-                <svg class="hero__dark-mode" aria-hidden="true">
-                    <use xlink:href="#paper-plane-dark"></use>
-                </svg>
+                {% include "patterns/components/icon/icon.html" with icon="paper-plane" variant="simple" classes="hero__light-mode" only %}
+                {% include "patterns/components/icon/icon.html" with icon="paper-plane-dark" variant="simple" classes="hero__dark-mode" only %}
             </div>
         </div>
     </div>
@@ -71,7 +67,7 @@
                 <div class="button-align button-align--home">
                     <a href="{% querystring page=newsletters.next_page_number %}" class="button">
                         <p class="button__text">Older</p>
-                        <svg class="arrow" aria-hidden="true"><use xlink:href="#arrow"></use></svg>
+                        {% include "patterns/components/icon/icon.html" with icon="arrow" variant="simple" classes="arrow" only %}
                     </a>
                 </div>
             </div>

@@ -3,7 +3,7 @@
         {% if next_post %}
             <li class="next-prev-post__item">
                 <a class="next-prev-post__link" href="{{ next_post.url }}">
-                    <svg class="next-prev-post__arrow" aria-hidden="true"><use xlink:href="#arrow-long"></use></svg>
+                    {% include "patterns/components/icon/icon.html" with icon="arrow-long" variant="simple" classes="next-prev-post__arrow" only %}
                     <span class="next-prev-post__label">Next post</span>
                     <span class="next-prev-post__title">{{ next_post.title }}</span>
                 </a>
@@ -13,7 +13,7 @@
         {% if previous_post %}
             <li class="next-prev-post__item">
                 <a class="next-prev-post__link" href="{{ previous_post.url }}">
-                    <svg class="next-prev-post__arrow next-prev-post__arrow--previous" aria-hidden="true"><use xlink:href="#arrow-long"></use></svg>
+                    {% include "patterns/components/icon/icon.html" with icon="arrow-long" variant="simple" classes="next-prev-post__arrow next-prev-post__arrow--previous" only %}
                     <span class="next-prev-post__label">Previous post</span>
                     <span class="next-prev-post__title">{{ previous_post.title }}</span>
                 </a>

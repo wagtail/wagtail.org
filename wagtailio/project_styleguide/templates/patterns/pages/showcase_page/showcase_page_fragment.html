@@ -20,7 +20,7 @@
                     <a class="showcase-card__link" aria-describedby="showcase-{{ item.title|slugify }}" href="{% if item.external_link %}{{ item.external_link }}{% else %}{% pageurl item.internal_link %}{% endif %}">
                         {{ item.link_text }}
                         <svg class="showcase-card__svg" width="15" height="16" aria-hidden="true">
-                            <use xlink:href="#{% if item.external_link %}open-link{% else %}arrow{% endif %}"></use>
+                            <use xlink:href="#icon-{% if item.external_link %}open-link{% else %}arrow{% endif %}"></use>
                         </svg>
                     </a>
                 </div>
@@ -38,7 +38,7 @@
                         Previous
                         <span class="u-sr-only">- Go to page {{ showcase_items.previous_page_number }}</span>
                     </p>
-                    <svg class="arrow" aria-hidden="true"><use xlink:href="#arrow"></use></svg>
+                    {% include "patterns/components/icon/icon.html" with icon="arrow" variant="simple" classes="arrow" only %}
                 </a>
             {% endif %}
 
@@ -49,7 +49,7 @@
             {% if showcase_items.has_next %}
                 <a href="?page={{ showcase_items.next_page_number }}{% if current_sector %}&sector={{ current_sector }}{% endif %}" class="pagination__next button">
                     <p class="button__text">Next</p>
-                    <svg class="arrow" aria-hidden="true"><use xlink:href="#arrow"></use></svg>
+                    {% include "patterns/components/icon/icon.html" with icon="arrow" variant="simple" classes="arrow" only %}
                 </a>
             {% endif %}
         </div>

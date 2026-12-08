@@ -26,9 +26,7 @@
 <div class="icon-grid">
     <div>
         <p>Arrow</p>
-        <svg>
-            <use xlink:href="#arrow"></use>
-        </svg>
+        {% include "patterns/components/icon/icon.html" with icon="arrow" variant="simple" only %}
     </div>
     <div>
         <p>Arrow alt</p>
@@ -156,9 +154,7 @@
     </div>
     <div>
         <p>Paper Plane</p>
-        <svg>
-            <use xlink:href="#paper-plane"></use>
-        </svg>
+        {% include "patterns/components/icon/icon.html" with icon="paper-plane" variant="simple" only %}
     </div>
     <div>
         <p>Paper Stack</p>
@@ -222,7 +218,7 @@
     </div>
     <div>
         <p>wagtail</p>
-        {% include "patterns/components/icon/icon.html" with icon="" overlay_icon="wagtail" %}
+        {% include "patterns/components/icon/icon.html" with icon="" overlay_icon="wagtail-bird" %}
     </div>
     <div>
         <p>wagtail-envelope</p>

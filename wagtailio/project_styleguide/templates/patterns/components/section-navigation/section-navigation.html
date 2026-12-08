@@ -9,7 +9,7 @@
                 {% for item in items %}
                     <li class="section-navigation__item">
                         <a class="section-navigation__link" href="{% pageurl item.page %}">
-                            <svg class="section-navigation__icon" aria-hidden="true"><use xlink:href="#arrow-in-circle-flat"></use></svg>
+                            {% include "patterns/components/icon/icon.html" with icon="arrow-in-circle-flat" variant="simple" classes="section-navigation__icon" only %}
                             {{ item.page.title }}
                         </a>
 

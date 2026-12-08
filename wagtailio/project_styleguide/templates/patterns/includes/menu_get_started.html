@@ -7,9 +7,7 @@
                     <div class="modal__container" role="dialog" aria-modal="true" {% if get_started.heading %}aria-labelledby="get-started-menu-title"{% endif %}>
                         <header class="modal__header">
                             <button class="modal__close-button" aria-label="Close the Get Started menu" data-micromodal-close>
-                                <svg class="modal__close-icon" aria-hidden="true">
-                                    <use xlink:href="#cross"></use>
-                                </svg>
+                                {% include "patterns/components/icon/icon.html" with icon="cross" variant="simple" classes="modal__close-icon" only %}
                             </button>
                         </header>
                         <div class="modal__content">
