@@ -26,9 +26,7 @@
                     Copy the command `{{ code_snippet }}`
                 {% endblocktrans %}
                 <button class="code-snippet__button" aria-label="{{ copy_label }}" data-copy-code-button>
-                    <svg class="code-snippet__icon" aria-hidden="true">
-                        <use xlink:href="#copy"></use>
-                    </svg>
+                    {% include "patterns/components/icon/icon.html" with icon="copy" variant="simple" classes="code-snippet__icon" only %}
                 </button>
                 <p class="code-snippet__confirmation" role="alert">{% trans 'Copied!' %}</p>
             </div>

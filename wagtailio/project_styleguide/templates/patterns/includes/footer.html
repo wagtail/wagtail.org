@@ -10,9 +10,7 @@
             <ul class="footer__links-wrap">
                 <li class="footer__link-item">
                     <a class="footer__icon-link footer__icon-link--sponsor" href="/sponsor/">
-                        <svg class="footer__icon" aria-hidden="true">
-                            <use xlink:href="#money"></use>
-                        </svg>
+                        {% include "patterns/components/icon/icon.html" with icon="money" variant="simple" classes="footer__icon" only %}
                         <div class="footer__icon-link-content">
                             <h2 class="footer__icon-link-heading">Sponsor Wagtail</h2>
                             <p class="mini-meta">Help build Wagtail enhancements and support the long-term health of the project</p>
@@ -21,9 +19,7 @@
                 </li>
                 <li class="footer__link-item">
                     <a class="footer__icon-link footer__icon-link--contribute" href="https://docs.wagtail.org/en/stable/contributing/index.html#contributing-to-wagtail">
-                        <svg class="footer__icon" aria-hidden="true">
-                            <use xlink:href="#code-file"></use>
-                        </svg>
+                        {% include "patterns/components/icon/icon.html" with icon="code-file" variant="simple" classes="footer__icon" only %}
                         <div class="footer__icon-link-content">
                             <h2 class="footer__icon-link-heading">Contribute code</h2>
                             <p class="mini-meta">1000+ contributors since 2014!</p>
@@ -40,37 +36,27 @@
                         <ul class="footer__social-list">
                             <li>
                                 <a href="https://www.linkedin.com/company/wagtail-cms/" aria-label="Follow Wagtail on LinkedIn">
-                                    <svg class="footer__social-icon" aria-hidden="true">
-                                        <use xlink:href="#linkedin"></use>
-                                    </svg>
+                                    {% include "patterns/components/icon/icon.html" with icon="linkedin" variant="simple" classes="footer__social-icon" only %}
                                 </a>
                             </li>
                             <li>
                                 <a href="https://github.com/wagtail/wagtail" aria-label="Follow Wagtail on GitHub">
-                                    <svg class="footer__social-icon footer__social-icon--github" aria-hidden="true">
-                                        <use xlink:href="#github"></use>
-                                    </svg>
+                                    {% include "patterns/components/icon/icon.html" with icon="github" variant="simple" classes="footer__social-icon footer__social-icon--github" only %}
                                 </a>
                             </li>
                             <li>
                                 <a href="https://www.youtube.com/channel/UCXsuEmvisPzuJPaIdpVM0yg" aria-label="Follow Wagtail on YouTube">
-                                    <svg class="footer__social-icon" aria-hidden="true">
-                                        <use xlink:href="#youtube"></use>
-                                    </svg>
+                                    {% include "patterns/components/icon/icon.html" with icon="youtube" variant="simple" classes="footer__social-icon" only %}
                                 </a>
                             </li>
                             <li>
                                 <a href="https://fosstodon.org/@wagtail" rel="me" aria-label="Follow Wagtail on Mastodon">
-                                    <svg class="footer__social-icon" aria-hidden="true">
-                                        <use xlink:href="#mastodon"></use>
-                                    </svg>
+                                    {% include "patterns/components/icon/icon.html" with icon="mastodon" variant="simple" classes="footer__social-icon" only %}
                                 </a>
                             </li>
                             <li>
                                 <a href="https://bsky.app/profile/wagtail.org" aria-label="Follow Wagtail on Bluesky">
-                                    <svg class="footer__social-icon" aria-hidden="true">
-                                        <use xlink:href="#bluesky"></use>
-                                    </svg>
+                                    {% include "patterns/components/icon/icon.html" with icon="bluesky" variant="simple" classes="footer__social-icon" only %}
                                 </a>
                             </li>
                         </ul>

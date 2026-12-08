@@ -23,7 +23,7 @@
                                {% if search_query %} value="{{ search_query }}"{% endif %}>
                         <button type="submit" class="button button--secondary button--form search__button" aria-label="Search the site content">
                             <span class="button__text">Search</span>
-                            <svg class="arrow" aria-hidden="true"><use xlink:href="#arrow"></use></svg>
+                            {% include "patterns/components/icon/icon.html" with icon="arrow" variant="simple" classes="arrow" only %}
                         </button>
                     </fieldset>
                 </form>

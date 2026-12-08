@@ -15,7 +15,7 @@
                                 <a class="breadcrumbs__link" href="{% pageurl ancestor_page %}">{{ ancestor_page.title }}</a>
                             {% endif %}
                             {% if not forloop.last %}
-                                <svg class="breadcrumbs__icon" aria-hidden="true"><use xlink:href="#chevron"></use></svg>
+                                {% include "patterns/components/icon/icon.html" with icon="chevron" variant="simple" classes="breadcrumbs__icon" only %}
                             {% endif %}
                         </li>
                     {% endif %}

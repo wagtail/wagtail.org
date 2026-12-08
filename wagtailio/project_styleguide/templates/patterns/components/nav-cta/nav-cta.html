@@ -1,8 +1,6 @@
 {% load wagtailcore_tags %}
 <a class="nav-cta" href="{% if cta.cta_url %}{{ cta.cta_url }}{% elif cta.cta_page %}{% pageurl cta.cta_page %}{% endif %}">
-    <svg class="nav-cta__icon" aria-hidden="true">
-        <use xlink:href="#{{ cta.icon }}" />
-    </svg>
+    {% include "patterns/components/icon/icon.html" with icon=cta.icon variant="simple" classes="nav-cta__icon" only %}
     <div class="nav-cta__content">
         <h3 class="nav-cta__heading">{{ cta.text }}</h3>
         {% if cta.sub_heading %}
@@ -12,7 +10,5 @@
             <p class="nav-cta__description">{{ cta.description }}</p>
         {% endif %}
     </div>
-    <svg class="nav-cta__arrow" aria-hidden="true">
-        <use xlink:href="#arrow-alt" />
-    </svg>
+    {% include "patterns/components/icon/icon.html" with icon="arrow-alt" variant="simple" classes="nav-cta__arrow" only %}
 </a>

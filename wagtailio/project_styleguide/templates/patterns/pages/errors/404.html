@@ -11,8 +11,6 @@
 
         {% include "patterns/includes/search-form.html" with classes="error-404__search" %}
 
-        <svg class="error-404__icon" aria-hidden="true">
-            <use xlink:href="#wagtail-bird" />
-        </svg>
+        {% include "patterns/components/icon/icon.html" with icon="wagtail-bird" variant="simple" classes="error-404__icon" only %}
     </div>
 {% endblock %}
