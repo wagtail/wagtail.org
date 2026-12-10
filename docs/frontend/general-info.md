@@ -22,7 +22,14 @@ The site uses [Django Pattern Library](https://torchbox.github.io/django-pattern
 
 ## Iconography
 
-The site uses icons throughout the build, a comprehensive list can be found [in the Pattern Library](http://localhost:8000/pattern-library/pattern/patterns/styleguide/icons.html). SVG optimsation is encouraged before being added to build - one library for doing this is [SVGO](https://github.com/svg/svgo).
+Browse the available icons in the [Pattern Library](http://localhost:8000/pattern-library/pattern/patterns/styleguide/icons.html).
+
+- Optimise new SVGs with a tool such as [SVGO](https://github.com/svg/svgo) before adding to the [shared SVG sprite](../../wagtailio/project_styleguide/templates/patterns/includes/svg_sprites.html).
+- Prefer using the [`icon.html` template](../../wagtailio/project_styleguide/templates/patterns/components/icon/icon.html) over directly writing SVG code.
+
+```django
+{% include "patterns/components/icon/icon.html" with icon="arrow" variant="simple" classes="arrow" only %}
+```
 
 ## Images
 

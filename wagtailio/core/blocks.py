@@ -309,7 +309,21 @@ class MultipleQuoteBlock(blocks.StructBlock):
 class RichTextBlock(blocks.StructBlock):
     rich_text = blocks.RichTextBlock(
         required=True,
-        features=["bold", "italic", "h2", "h3", "ol", "ul", "link", "document"],
+        features=[
+            "bold",
+            "italic",
+            "h2",
+            "h3",
+            "h4",
+            "h5",
+            "h6",
+            "code",
+            "hr",
+            "ol",
+            "ul",
+            "link",
+            "document",
+        ],
     )
 
     class Meta:

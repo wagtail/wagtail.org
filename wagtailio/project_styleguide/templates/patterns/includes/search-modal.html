@@ -3,9 +3,7 @@
         <div class="modal__container" role="dialog" aria-modal="true">
             <div class="modal__content">
                 <button class="modal__close-button" aria-label="Close the Search" data-micromodal-close>
-                    <svg class="modal__close-icon" aria-hidden="true">
-                        <use xlink:href="#cross"></use>
-                    </svg>
+                    {% include "patterns/components/icon/icon.html" with icon="cross" variant="simple" classes="modal__close-icon" only %}
                 </button>
                 {% include "patterns/includes/search-form.html" with input_id=input_id %}
             </div>

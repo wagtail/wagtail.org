@@ -24,12 +24,8 @@
         {# Paper plane svg is made of mupltiple paths - different to the other icon choices #}
         {% if value.icon == 'paper-plane' %}
             <div class="hero__icon hero__icon--paper-plane">
-                <svg class="hero__light-mode" aria-hidden="true">
-                    <use xlink:href="#paper-plane"></use>
-                </svg>
-                <svg class="hero__dark-mode" aria-hidden="true">
-                    <use xlink:href="#paper-plane-dark"></use>
-                </svg>
+                {% include "patterns/components/icon/icon.html" with icon="paper-plane" variant="simple" classes="hero__light-mode" only %}
+                {% include "patterns/components/icon/icon.html" with icon="paper-plane-dark" variant="simple" classes="hero__dark-mode" only %}
             </div>
         {% elif value.icon %}
             {% include "patterns/components/icon/icon.html" with icon=value.icon classes="icon--primary hero__icon" %}
