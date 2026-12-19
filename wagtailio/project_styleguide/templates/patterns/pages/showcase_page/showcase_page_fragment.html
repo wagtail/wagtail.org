@@ -30,28 +30,4 @@
     {% if page.cta %}
         {% include_block page.cta %}
     {% endif %}
-    <div>
-        <div class="pagination pagination--showcase print-hidden">
-            {% if showcase_items.has_previous %}
-                <a href="?page={{ showcase_items.previous_page_number }}{% if current_sector %}&sector={{ current_sector }}{% endif %}" class="pagination__previous button button--reverse">
-                    <p class="button__text">
-                        Previous
-                        <span class="u-sr-only">- Go to page {{ showcase_items.previous_page_number }}</span>
-                    </p>
-                    {% include "patterns/components/icon/icon.html" with icon="arrow" variant="simple" classes="arrow" only %}
-                </a>
-            {% endif %}
-
-            <span class="pagination__page-count mini-meta">
-                Page {{ showcase_items.number }} of {{ showcase_items.paginator.num_pages }}
-            </span>
-
-            {% if showcase_items.has_next %}
-                <a href="?page={{ showcase_items.next_page_number }}{% if current_sector %}&sector={{ current_sector }}{% endif %}" class="pagination__next button">
-                    <p class="button__text">Next</p>
-                    {% include "patterns/components/icon/icon.html" with icon="arrow" variant="simple" classes="arrow" only %}
-                </a>
-            {% endif %}
-        </div>
-    </div>
 </div>
