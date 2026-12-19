@@ -9,9 +9,8 @@
     max-width: 800px;
     position: relative;
     box-shadow: 0 10px 60px 0 rgba(0, 0, 0, 0.1);
-    // Showcase cards use the same styles in light and dark mode.
-    background: $color--white;
-    color: $color--off-black;
+    background: var(--color--light-dark);
+    color: var(--color--text);
 
     border-radius: 10px;
 
@@ -65,7 +64,7 @@
     }
 
     &__link {
-        color: $color--teal;
+        color: var(--color--link);
         align-self: self-end;
         text-decoration: none;
         font-size: 1.25rem;
