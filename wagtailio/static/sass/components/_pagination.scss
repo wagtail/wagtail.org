@@ -2,8 +2,6 @@
 @use "../abstracts/variables" as *;
 
 .pagination {
-    $root: &;
-
     @include sf-spacing(2);
     grid-column: 2 / span 2;
     display: flex;
@@ -50,21 +48,5 @@
 
     &__ellipsis {
         font-size: 1.25rem;
-    }
-
-    &--showcase {
-        padding: 50px 0 100px 0;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        flex-direction: row;
-
-        @include media-query(smallonly) {
-            flex-direction: column;
-            #{$root}__previous,
-                #{$root}__next {
-                width: 60%;
-            }
-        }
     }
 }
