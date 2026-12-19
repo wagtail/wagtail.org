@@ -33,4 +33,6 @@
             {% include "patterns/pages/showcase_page/showcase_page_fragment.html" %}
         </div>
     </div>
+
+    {% include "patterns/components/pagination/pagination.html" with paginator_page=showcase_items %}
 {% endblock %}

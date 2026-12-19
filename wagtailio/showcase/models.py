@@ -80,6 +80,7 @@ class ShowcasePage(SocialMediaMixin, CrossPageMixin, Page):
 
         if request.is_preview:
             showcase_items = filtered.all()
+            pagination_sequence = []
         else:
             paginator = Paginator(filtered, 6)
             page = request.GET.get("page")
@@ -88,13 +89,16 @@ class ShowcasePage(SocialMediaMixin, CrossPageMixin, Page):
             except PageNotAnInteger:
                 showcase_items = paginator.page(1)
             except EmptyPage:
-                showcase_items = None
+                showcase_items = paginator.page(paginator.num_pages)
+            pagination_sequence = paginator.get_elided_page_range(
+                showcase_items.number, on_each_side=2, on_ends=1
+            )
 
         context.update(
             {
                 "sectors": sectors,
                 "showcase_items": showcase_items,
-                "current_sector": request.GET.get("sector") or "All",
+                "pagination_sequence": pagination_sequence,
             }
         )
 
