@@ -11,6 +11,7 @@
 - CSS linting with `stylelint`
 - JS linting with `eslint`
 - JS testing with Jest. Run `npm test`, `npm run test:watch`, or `npm run test:coverage`.
+- Accessibility testing with [pa11y-ci](https://github.com/pa11y/pa11y-ci). Install it with `npm install -g pa11y-ci`, start the site at `http://localhost:8000`, then run `npm run pa11y` to check the pages in the local sitemap.
 
 ## Developing with it
 
