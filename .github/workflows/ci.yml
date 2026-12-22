@@ -76,6 +76,12 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
+      - uses: actions/setup-node@v7.1.0
+        with:
+          node-version-file: '.nvmrc'
+          cache: 'npm'
+      - run: npm ci --no-audit
+      - run: npm run build:prod
       - name: Install Poetry
         run: pipx install poetry==2.5.1 # Make sure this matches POETRY_VERSION in the Dockerfile
       - name: Set up Python
