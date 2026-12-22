@@ -15,6 +15,7 @@
 .npm-debug.log
 media.old
 node_modules
+/coverage
 /wagtailio/static_compiled
 .idea
 /.python-version
