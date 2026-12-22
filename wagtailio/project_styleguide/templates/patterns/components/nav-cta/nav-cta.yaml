@@ -1,1 +1,5 @@
 context:
+  cta:
+    cta_url: '#'
+    icon: rocket
+    text: Get started with Wagtail
