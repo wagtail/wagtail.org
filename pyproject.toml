@@ -40,3 +40,5 @@ wagtail-schema-org = "~5.0"
 pre-commit = "4.7.0"
 djhtml = "3.0.11"
 ruff = "0.17.4"  # keep in sync with .pre-commit-config.yaml
+factory-boy = "3.3.3"
+wagtail-factories = "4.5.0"

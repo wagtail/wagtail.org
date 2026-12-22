@@ -17,6 +17,7 @@
 
 - To start the development environment, follow instruction in README.md in the project root
 - Source files for developing your project are in `static` and the distribution folder for the compiled assets is `static_compiled`. Don't make direct changes to the `static_compiled` directory as they will be overwritten.
+- The Django page-rendering tests use the frontend asset manifests. When running them outside Docker, run `npm run build:prod` and `python manage.py collectstatic --noinput` with the test settings before running `python manage.py test`.
 
 ## Django Pattern Library
 
