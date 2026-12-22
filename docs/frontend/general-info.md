@@ -10,6 +10,7 @@
     - With `css-loader`, `postcss-loader`, and `sass-loader` to process stylesheets.
 - CSS linting with `stylelint`
 - JS linting with `eslint`
+- JS testing with Jest. Run `npm test`, `npm run test:watch`, or `npm run test:coverage`.
 
 ## Developing with it
 
