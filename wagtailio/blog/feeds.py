@@ -34,5 +34,7 @@ class BlogFeed(Feed):
 
         return ", ".join(authors)
 
-    def item_pubdate(self, item):
+    def item_pubdate(self, item: BlogPage) -> datetime | None:
+        if item.date is None:
+            return None
         return datetime.combine(item.date, time())
