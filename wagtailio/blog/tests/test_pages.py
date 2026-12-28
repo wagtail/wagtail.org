@@ -1,6 +1,7 @@
 import datetime
 
 from django.test import TestCase
+from django.urls import reverse
 
 from wagtail.models import Page, Site
 
@@ -60,3 +61,12 @@ class BlogTests(TestCase):
     def test_next_and_previous_posts(self):
         self.assertEqual(self.older.next_post, self.newer)
         self.assertEqual(self.newer.previous_post, self.older)
+
+    def test_feed_handles_post_without_date(self):
+        BlogPageFactory(parent=self.index, title="Undated post", date=None)
+
+        response = self.client.get(reverse("blog_feed"))
+
+        self.assertContains(response, "Undated post")
+        self.assertContains(response, "Newer post")
+        self.assertContains(response, "<pubDate>", count=2)
